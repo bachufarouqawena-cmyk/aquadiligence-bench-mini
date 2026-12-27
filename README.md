@@ -25,3 +25,51 @@ aquadiligence-bench-mini/
 ├── run_baseline.py    # Zero-shot LLM agent evaluation harness (OpenAI-compatible API)
 ├── sample_tasks.json  # 5 generated pilot tasks with deterministic ground-truth labels
 └── README.md
+
+
+System Architecture v1.0
+aquadiligence-bench-mini/
+│
+├── README.md
+├── requirements.txt
+│
+├── simulator.py
+├── verifier.py
+│
+├── agent/
+│   ├── __init__.py
+│   ├── reasoning.py
+│   ├── planner.py
+│   ├── decision_engine.py
+│   └── report_generator.py
+│
+├── knowledge_base/
+│   ├── hydrology/
+│   ├── chemistry/
+│   ├── engineering/
+│   ├── finance/
+│   └── regulations/
+│
+├── tools/
+│   ├── hydrology.py
+│   ├── water_chemistry.py
+│   ├── treatment.py
+│   ├── well_engineering.py
+│   ├── capex.py
+│   └── regulatory.py
+│
+├── data/
+│   ├── public/
+│   │   └── scenarios.json
+│   └── schemas/
+│       ├── input_schema.json
+│       └── output_schema.json
+│
+├── evaluation/
+│   ├── scoring.py
+│   └── metrics.py
+│
+└── tests/
+    ├── test_simulator.py
+    ├── test_verifier.py
+    └── test_agent.py
