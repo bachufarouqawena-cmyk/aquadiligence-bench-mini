@@ -10,6 +10,7 @@ A verifiable reinforcement learning RL environment  and Benchmark for industrial
 ---
 
 ## Why This Matters
+
 Semiconductor fabs and AI data centers fail financially and operationally when sited over depleting aquifers or incompatible groundwater chemistry:
 - **Water Purity Drives Extraction Volume:** High raw Total Dissolved Solids (TDS) and reactive silica force multi-pass Reverse Osmosis (RO) + Electrodeionization (EDI) trains with lower recovery rates (e.g., 62% vs. 78%), requiring the facility to pump *more* raw groundwater per gallon of usable UPW.
 - **Mineral Chemistry Governs Well Engineering:** Elevated chlorides or hydrogen sulfide (H₂S) corrode standard PVC/304 casings, requiring 316L stainless steel structural specs and higher CapEx.
@@ -26,6 +27,8 @@ aquadiligence-bench-mini/
 ├── sample_tasks.json  # 5 generated pilot tasks with deterministic ground-truth labels
 └── README.md
 
+---
+##Planned Full 6-Month Architecture
 
 System Architecture v1.0
 aquadiligence-bench-mini/
